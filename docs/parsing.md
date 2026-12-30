@@ -1,5 +1,7 @@
 # Parsing CSS into AST
 
+The project aims to support baseline newly available CSS features.
+
 > NOTE: Currently, parser omits redundant separators, spaces and comments (except exclamation comments, i.e. `/*! comment */`) on AST build.
 
 ## parse(source[, options])
